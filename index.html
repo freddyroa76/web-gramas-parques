@@ -104,13 +104,37 @@
         gap: 20px;
         align-items: center;
       }
-      .nav-menu > a {
+      .nav-menu > a:not(.contacto-link),
+      .dropbtn {
         font-family: "Montserrat", sans-serif;
         font-weight: 700;
         font-size: 0.85rem;
         color: #0c4a6e;
         text-transform: uppercase;
         text-decoration: none;
+      }
+      .dropdown {
+        position: relative;
+        display: flex;
+        align-items: center;
+      }
+      .submenu-toggle,
+      .dropdown-content {
+        display: none;
+      }
+      .contacto-link {
+        color: var(--verde-natural);
+        font-weight: 700;
+        text-transform: uppercase;
+        text-decoration: none;
+        font-size: 0.8rem;
+        border: 1px solid var(--verde-natural);
+        padding: 6px 20px;
+        border-radius: 50px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        line-height: 1;
       }
       .mobile-toggle {
         display: none;
@@ -193,14 +217,9 @@
       }
     </style>
 
-    <!-- Load non-critical CSS asynchronously -->
-    <link
-      rel="stylesheet"
-      href="./css/style.css"
-      media="print"
-      onload="this.media = 'all'"
-    />
-    <noscript><link rel="stylesheet" href="./css/style.css" /></noscript>
+    <!-- Preload and load main stylesheet reliably in Live Server and production -->
+    <link rel="preload" href="./css/style.css" as="style" />
+    <link rel="stylesheet" href="./css/style.css" />
 
     <script type="application/ld+json">
       {
@@ -258,6 +277,7 @@
       href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@400;600&display=swap"
       rel="stylesheet"
       media="print"
+      data-async-css
       onload="this.media = 'all'"
     />
     <noscript>
@@ -272,6 +292,7 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
       media="print"
+      data-async-css
       onload="this.media = 'all'"
     />
     <noscript>
@@ -286,10 +307,12 @@
     <style>
       /* Mantenemos tu estilo exacto del banner para LCP */
       .hero {
-        background:
+        background-image:
           linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
-          url("./img/banner/Banner-gramas-Barranquilla.webp") center/cover
-            no-repeat;
+          url("./img/banner/Banner-gramas-Barranquilla.webp");
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
       }
     </style>
   </head>
@@ -473,7 +496,7 @@
 
       <section class="section">
         <div class="container text-center">
-          <h2 style="margin-bottom: 40px; color: var(--azul-oscuro)">
+          <h2 style="margin-bottom: 40px; color: var(--azul-confianza)">
             Nuestras Líneas de Negocio
           </h2>
 
@@ -681,6 +704,7 @@
               href="https://www.instagram.com/gramasyparquescolombia/"
               aria-label="Síguenos en Instagram"
               target="_blank"
+              rel="noopener noreferrer"
             >
               <i class="fab fa-instagram"></i>
             </a>
@@ -689,6 +713,7 @@
               href="https://web.facebook.com/gramasyparquescolombia"
               aria-label="Síguenos en Facebook"
               target="_blank"
+              rel="noopener noreferrer"
             >
               <i class="fab fa-facebook-f"></i>
             </a>

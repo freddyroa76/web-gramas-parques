@@ -1,3 +1,10 @@
+// Respaldo para hojas de estilo diferidas (media="print") si el entorno bloquea onload inline
+document
+  .querySelectorAll('link[rel="stylesheet"][media="print"][data-async-css]')
+  .forEach((link) => {
+    link.media = "all";
+  });
+
 document.addEventListener("DOMContentLoaded", function () {
   console.log(
     "⚡ JS Experto: Gramas y Parques - Sistema de Filtrado Integrado",
