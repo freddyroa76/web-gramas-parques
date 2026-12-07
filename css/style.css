@@ -405,6 +405,7 @@ header {
   border-radius: 12px;
   color: var(--blanco) !important;
   line-height: 1.5;
+  -webkit-backdrop-filter: blur(4px);
   backdrop-filter: blur(4px);
   text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.9);
 }
@@ -470,8 +471,8 @@ header {
 
   /* Estilos Badge (Pastilla Transparente) */
   background: rgba(234, 88, 12, 0.85) !important;
-  backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
   color: white;
   padding: 8px 20px;
   border-radius: 50px; /* Redondo completo */
@@ -773,6 +774,7 @@ footer::before {
   height: 100%;
   background-color: rgba(0, 0, 0, 0.6);
   z-index: 10000;
+  -webkit-backdrop-filter: blur(3px);
   backdrop-filter: blur(3px);
   animation: fadeIn 0.3s;
 }
@@ -1628,3 +1630,61 @@ main > .section:first-of-type,
 .tag-blue {
   background: #007bff;
 } /* Parques */
+
+/* Clases de apoyo extraídas de estilos inline en index.html */
+.hero-highlight {
+  color: var(--naranja-urgencia);
+}
+.section-title {
+  margin-bottom: 40px;
+  color: var(--azul-confianza);
+}
+.check-list {
+  list-style: none;
+  margin-top: 20px;
+}
+.check-list li {
+  margin-bottom: 10px;
+}
+.contact-cta-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.contact-cta-btn {
+  width: 100%;
+  max-width: 300px;
+}
+.footer-col h3 {
+  color: #f0f7ff;
+  margin-bottom: 15px;
+}
+.footer-contact-icon {
+  color: var(--naranja-urgencia);
+  margin-right: 5px;
+}
+.copyright-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  text-align: center;
+}
+.legal-links {
+  font-size: 0.8rem;
+  opacity: 0.6;
+  font-weight: 300;
+}
+.legal-links a {
+  color: inherit;
+  text-decoration: none;
+}
+.legal-separator {
+  margin: 0 5px;
+}
+.wa-intro {
+  font-size: 0.8rem;
+  margin-bottom: 10px;
+  color: #555;
+}
