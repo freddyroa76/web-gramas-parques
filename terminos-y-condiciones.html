@@ -11,13 +11,14 @@
     <meta name="robots" content="noindex" />
 
     <link rel="icon" href="img/favicon.ico" type="image/x-icon" />
-    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/style.css?v=2" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
       href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@400;600&display=swap"
       rel="stylesheet"
       media="print"
+      data-async-css
       onload="this.media = 'all'"
     />
     <noscript>
@@ -32,6 +33,7 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
       media="print"
+      data-async-css
       onload="this.media = 'all'"
     />
     <noscript>
@@ -222,7 +224,7 @@
             </div>
           </div>
 
-          <a href="blog.html" style="font-weight: 700" id="link-blog">BLOG</a>
+          <a href="blog.html" id="link-blog">BLOG</a>
           <a href="contacto.html" class="contacto-link" id="link-contacto"
             >CONTÁCTENOS</a
           >
@@ -312,7 +314,7 @@
     <footer>
       <div class="container footer-grid">
         <div class="footer-col">
-          <h3 style="color: #f0f7ff; margin-bottom: 15px">
+          <h3>
             GRAMAS Y PARQUES COLOMBIA
           </h3>
           <p>
@@ -325,6 +327,7 @@
               href="https://www.instagram.com/gramasyparquescolombia/"
               aria-label="Síguenos en Instagram"
               target="_blank"
+              rel="noopener noreferrer"
             >
               <i class="fab fa-instagram"></i>
             </a>
@@ -333,6 +336,7 @@
               href="https://web.facebook.com/gramasyparquescolombia"
               aria-label="Síguenos en Facebook"
               target="_blank"
+              rel="noopener noreferrer"
             >
               <i class="fab fa-facebook-f"></i>
             </a>
@@ -340,7 +344,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 style="color: #f0f7ff; margin-bottom: 15px">Enlaces Rápidos</h3>
+          <h3>Enlaces Rápidos</h3>
           <ul class="footer-links">
             <li><a href="index.html">Inicio</a></li>
             <li>
@@ -357,60 +361,30 @@
         </div>
 
         <div class="footer-col">
-          <h3 style="color: #f0f7ff; margin-bottom: 15px">Contacto</h3>
+          <h3>Contacto</h3>
           <p>
-            <i
-              class="fas fa-map-marker-alt"
-              style="color: var(--naranja-urgencia); margin-right: 5px"
-            ></i>
+            <i class="fas fa-map-marker-alt footer-contact-icon"></i>
             Cra 19D #52-85, Barranquilla - Atlántico
           </p>
           <p>
-            <i
-              class="fas fa-phone-alt"
-              style="color: var(--naranja-urgencia); margin-right: 5px"
-            ></i>
+            <i class="fas fa-phone-alt footer-contact-icon"></i>
             (+57) 311 253 1330
           </p>
           <p>
-            <i
-              class="fas fa-envelope"
-              style="color: var(--naranja-urgencia); margin-right: 5px"
-            ></i>
+            <i class="fas fa-envelope footer-contact-icon"></i>
             comercial@gramasyparquescolombia.com
           </p>
         </div>
       </div>
 
       <div class="copyright-bar">
-        <div
-          class="container"
-          style="
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            gap: 5px;
-            text-align: center;
-          "
-        >
+        <div class="container copyright-content">
           <span>© 2025 Gramas y Parques Colombia</span>
 
-          <div
-            class="legal-links"
-            style="font-size: 0.8rem; opacity: 0.6; font-weight: 300"
-          >
-            <a
-              href="politica-de-privacidad.html"
-              style="color: inherit; text-decoration: none"
-              >Política de Privacidad</a
-            >
-            <span style="margin: 0 5px">|</span>
-            <a
-              href="terminos-y-condiciones.html"
-              style="color: inherit; text-decoration: none"
-              >Términos y Condiciones</a
-            >
+          <div class="legal-links">
+            <a href="politica-de-privacidad.html">Política de Privacidad</a>
+            <span class="legal-separator">|</span>
+            <a href="terminos-y-condiciones.html">Términos y Condiciones</a>
           </div>
         </div>
       </div>
@@ -419,6 +393,7 @@
       class="whatsapp-float"
       id="wa-button"
       role="button"
+      tabindex="0"
       aria-label="Abrir chat de asesoría por WhatsApp"
     >
       <img
@@ -436,6 +411,7 @@
           class="close-modal"
           id="close-wa"
           role="button"
+          tabindex="0"
           aria-label="Cerrar ventana"
           >&times;</span
         >
@@ -444,7 +420,7 @@
           <p>Ingeniería Recreativa</p>
         </div>
         <div class="wa-body">
-          <p style="font-size: 0.8rem; margin-bottom: 10px; color: #555">
+          <p class="wa-intro">
             Hola, indícanos:
           </p>
           <label for="wa-name">Tu Nombre:</label>
@@ -460,7 +436,7 @@
           </select>
           <label for="wa-desc">Cuéntanos más (Opcional):</label>
           <textarea id="wa-desc" rows="2"></textarea>
-          <button class="btn-whatsapp-send" id="btn-send-wa">
+          <button class="btn-whatsapp-send" id="btn-send-wa" type="button">
             INICIAR CHAT 🚀
           </button>
         </div>
@@ -474,6 +450,6 @@
     >
       <i class="fas fa-arrow-up"></i>
     </a>
-    <script src="js/main.js" defer></script>
+    <script src="js/main.js?v=2" defer></script>
   </body>
 </html>

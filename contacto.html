@@ -10,13 +10,14 @@
     />
 
     <link rel="icon" href="img/favicon.ico" type="image/x-icon" />
-    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/style.css?v=2" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
       href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800;900&family=Inter:wght@400;600&display=swap"
       rel="stylesheet"
       media="print"
+      data-async-css
       onload="this.media='all'"
     />
     <noscript>
@@ -31,6 +32,7 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
       media="print"
+      data-async-css
       onload="this.media='all'"
     />
     <noscript>
@@ -272,7 +274,7 @@
             </div>
           </div>
 
-          <a href="blog.html" style="font-weight: 700" id="link-blog">BLOG</a>
+          <a href="blog.html" id="link-blog">BLOG</a>
           <a href="contacto.html" class="contacto-link" id="link-contacto"
             >CONTÁCTENOS</a
           >
@@ -288,28 +290,25 @@
       </div>
     </nav>
 
-    <section
-      class="section bg-light page-header"
-      style="padding-top: 20px; padding-bottom: 20px"
-    >
+    <section class="section bg-light page-header page-header-compact">
       <div class="container text-center">
-        <h1 class="titulo-seccion" style="margin-top: 0; margin-bottom: 10px">
+        <h1 class="titulo-seccion page-header-title">
           Hablemos de tu
-          <span style="color: var(--naranja-urgencia)">Proyecto</span>
+          <span class="text-accent-orange">Proyecto</span>
         </h1>
-        <p class="section-desc" style="margin-bottom: 0">
+        <p class="section-desc mb-0">
           Estamos listos para asesorarte.
         </p>
       </div>
     </section>
 
-    <section class="section section-reduced-top" style="padding-bottom: 50px">
+    <section class="section section-reduced-top contact-section-main">
       <div class="container">
         <div class="contact-grid">
           <div class="contact-info-wrapper">
-            <div class="info-card" style="height: 100%">
+            <div class="info-card info-card-full">
               <h3>Sede Principal</h3>
-              <p style="margin-bottom: 25px; font-size: 0.95rem">
+              <p class="info-card-lead">
                 Visítanos o llámanos para una asesoría técnica personalizada.
               </p>
 
@@ -349,67 +348,19 @@
                 </div>
               </div>
 
-              <div
-                class="benefits-list"
-                style="
-                  margin-top: 30px;
-                  padding-top: 20px;
-                  border-top: 1px dashed #ddd;
-                "
-              >
-                <h4
-                  style="
-                    margin-bottom: 15px;
-                    color: var(--texto-principal);
-                    font-size: 1rem;
-                  "
-                >
-                  ¿Por qué cotizar con nosotros?
-                </h4>
-                <ul style="list-style: none; padding: 0">
-                  <li
-                    style="
-                      margin-bottom: 10px;
-                      display: flex;
-                      align-items: center;
-                      gap: 10px;
-                      font-size: 0.9rem;
-                    "
-                  >
-                    <i
-                      class="fas fa-check-circle"
-                      style="color: var(--verde-natural)"
-                    ></i>
+              <div class="benefits-list">
+                <h4>¿Por qué cotizar con nosotros?</h4>
+                <ul>
+                  <li>
+                    <i class="fas fa-check-circle"></i>
                     Asesoría Técnica Especializada
                   </li>
-                  <li
-                    style="
-                      margin-bottom: 10px;
-                      display: flex;
-                      align-items: center;
-                      gap: 10px;
-                      font-size: 0.9rem;
-                    "
-                  >
-                    <i
-                      class="fas fa-check-circle"
-                      style="color: var(--verde-natural)"
-                    ></i>
+                  <li>
+                    <i class="fas fa-check-circle"></i>
                     Cumplimiento Normativo de construcción
                   </li>
-                  <li
-                    style="
-                      margin-bottom: 10px;
-                      display: flex;
-                      align-items: center;
-                      gap: 10px;
-                      font-size: 0.9rem;
-                    "
-                  >
-                    <i
-                      class="fas fa-check-circle"
-                      style="color: var(--verde-natural)"
-                    ></i>
+                  <li>
+                    <i class="fas fa-check-circle"></i>
                     Envíos e Instalación Nacional
                   </li>
                 </ul>
@@ -483,7 +434,7 @@
               </div>
               <button type="submit" class="btn btn-primary full-width">
                 ENVIAR SOLICITUD
-                <i class="fas fa-paper-plane" style="margin-left: 8px"></i>
+                <i class="fas fa-paper-plane btn-send-icon"></i>
               </button>
             </form>
           </div>
@@ -491,19 +442,12 @@
       </div>
     </section>
 
-    <section
-      style="
-        width: 100%;
-        height: 450px;
-        border-top: 1px solid #ddd;
-        border-bottom: 1px solid #ddd;
-      "
-    >
+    <section class="contact-map-section">
       <iframe
         src="https://maps.google.com/maps?q=Carrera+19D+%23+52+-+85,+Barranquilla&t=&z=16&ie=UTF8&iwloc=&output=embed"
         width="100%"
         height="100%"
-        style="border: 0"
+        class="contact-map-iframe"
         allowfullscreen=""
         loading="lazy"
         title="Mapa de ubicación Gramas y Parques Colombia"
@@ -514,7 +458,7 @@
     <footer>
       <div class="container footer-grid">
         <div class="footer-col">
-          <h3 style="color: #f0f7ff; margin-bottom: 15px">
+          <h3>
             GRAMAS Y PARQUES COLOMBIA
           </h3>
           <p>
@@ -527,6 +471,7 @@
               href="https://www.instagram.com/gramasyparquescolombia/"
               aria-label="Síguenos en Instagram"
               target="_blank"
+              rel="noopener noreferrer"
             >
               <i class="fab fa-instagram"></i>
             </a>
@@ -535,6 +480,7 @@
               href="https://web.facebook.com/gramasyparquescolombia"
               aria-label="Síguenos en Facebook"
               target="_blank"
+              rel="noopener noreferrer"
             >
               <i class="fab fa-facebook-f"></i>
             </a>
@@ -542,7 +488,7 @@
         </div>
 
         <div class="footer-col">
-          <h3 style="color: #f0f7ff; margin-bottom: 15px">Enlaces Rápidos</h3>
+          <h3>Enlaces Rápidos</h3>
           <ul class="footer-links">
             <li><a href="index.html">Inicio</a></li>
             <li>
@@ -559,60 +505,30 @@
         </div>
 
         <div class="footer-col">
-          <h3 style="color: #f0f7ff; margin-bottom: 15px">Contacto</h3>
+          <h3>Contacto</h3>
           <p>
-            <i
-              class="fas fa-map-marker-alt"
-              style="color: var(--naranja-urgencia); margin-right: 5px"
-            ></i>
+            <i class="fas fa-map-marker-alt footer-contact-icon"></i>
             Cra 19D #52-85, Barranquilla - Atlántico
           </p>
           <p>
-            <i
-              class="fas fa-phone-alt"
-              style="color: var(--naranja-urgencia); margin-right: 5px"
-            ></i>
+            <i class="fas fa-phone-alt footer-contact-icon"></i>
             (+57) 311 253 1330
           </p>
           <p>
-            <i
-              class="fas fa-envelope"
-              style="color: var(--naranja-urgencia); margin-right: 5px"
-            ></i>
+            <i class="fas fa-envelope footer-contact-icon"></i>
             comercial@gramasyparquescolombia.com
           </p>
         </div>
       </div>
 
       <div class="copyright-bar">
-        <div
-          class="container"
-          style="
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            gap: 5px;
-            text-align: center;
-          "
-        >
+        <div class="container copyright-content">
           <span>© 2025 Gramas y Parques Colombia</span>
 
-          <div
-            class="legal-links"
-            style="font-size: 0.8rem; opacity: 0.6; font-weight: 300"
-          >
-            <a
-              href="politica-de-privacidad.html"
-              style="color: inherit; text-decoration: none"
-              >Política de Privacidad</a
-            >
-            <span style="margin: 0 5px">|</span>
-            <a
-              href="terminos-y-condiciones.html"
-              style="color: inherit; text-decoration: none"
-              >Términos y Condiciones</a
-            >
+          <div class="legal-links">
+            <a href="politica-de-privacidad.html">Política de Privacidad</a>
+            <span class="legal-separator">|</span>
+            <a href="terminos-y-condiciones.html">Términos y Condiciones</a>
           </div>
         </div>
       </div>
@@ -622,6 +538,7 @@
       class="whatsapp-float"
       id="wa-button"
       role="button"
+      tabindex="0"
       aria-label="Abrir chat de asesoría por WhatsApp"
     >
       <img
@@ -639,6 +556,7 @@
           class="close-modal"
           id="close-wa"
           role="button"
+          tabindex="0"
           aria-label="Cerrar ventana"
           >&times;</span
         >
@@ -647,7 +565,7 @@
           <p>Ingeniería Recreativa</p>
         </div>
         <div class="wa-body">
-          <p style="font-size: 0.8rem; margin-bottom: 10px; color: #555">
+          <p class="wa-intro">
             Hola, para atenderte mejor por favor indícanos:
           </p>
           <label for="wa-name">Tu Nombre:</label>
@@ -663,12 +581,12 @@
           </select>
           <label for="wa-desc">Cuéntanos más (Opcional):</label>
           <textarea id="wa-desc" rows="2"></textarea>
-          <button class="btn-whatsapp-send" id="btn-send-wa">
+          <button class="btn-whatsapp-send" id="btn-send-wa" type="button">
             INICIAR CHAT 🚀
           </button>
         </div>
       </div>
-    </nav>
+    </div>
 
     <a
       href="#"
@@ -679,6 +597,6 @@
       <i class="fas fa-arrow-up"></i>
     </a>
 
-    <script src="js/main.js" defer></script>
+    <script src="js/main.js?v=2" defer></script>
   </body>
 </html>

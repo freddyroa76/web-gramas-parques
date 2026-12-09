@@ -10,13 +10,14 @@
     <title>Catálogo Gramas Sintéticas 2026 | Precios y Especificaciones</title>
 
     <link rel="icon" href="../img/favicon.ico" type="image/x-icon" />
-    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/style.css?v=2" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
       href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@400;600&display=swap"
       rel="stylesheet"
       media="print"
+      data-async-css
       onload="this.media='all'"
     />
     <noscript>
@@ -31,6 +32,7 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
       media="print"
+      data-async-css
       onload="this.media='all'"
     />
     <noscript>
@@ -174,6 +176,47 @@
           min-width: 0;
         }
       }
+
+      /* Fondos de lupas zoom específicos del catálogo */
+      .zoom-mono {
+        background-image: url("../img/productos/gramas/grama-monofilamento-zoom.webp");
+      }
+      .zoom-fib {
+        background-image: url("../img/productos/gramas/grama-fibrilada-zoom.webp");
+      }
+      .zoom-sin-relleno {
+        background-image: url("../img/productos/gramas/grama-sin-relleno-zoom.webp");
+      }
+      .zoom-tennis {
+        background-image: url("../img/productos/gramas/grama-tennis-zoom.webp");
+      }
+      .zoom-ultra-20 {
+        background-image: url("../img/productos/gramas/paisajismo-20-zoom.webp");
+      }
+      .zoom-ultra-25 {
+        background-image: url("../img/productos/gramas/paisajismo-25-zoom.webp");
+      }
+      .zoom-ultra-30 {
+        background-image: url("../img/productos/gramas/paisajismo-30-zoom.webp");
+      }
+      .zoom-ultra-38 {
+        background-image: url("../img/productos/gramas/paisajismo-38-zoom.webp");
+      }
+      .zoom-ultra-40 {
+        background-image: url("../img/productos/gramas/paisajismo-40-zoom.webp");
+      }
+      .zoom-tapi-4 {
+        background-image: url("../img/productos/gramas/tapigrass-4-zoom.webp");
+      }
+      .zoom-tapi-7 {
+        background-image: url("../img/productos/gramas/tapigrass-7-zoom.webp");
+      }
+      .zoom-tapi-10 {
+        background-image: url("../img/productos/gramas/tapigrass-10-zoom.webp");
+      }
+      .zoom-tapi-15 {
+        background-image: url("../img/productos/gramas/tapigrass-15.webp");
+      }
     </style>
 
   </head>
@@ -237,7 +280,7 @@
         </div>
       </div>
 
-      <a href="../blog.html" style="font-weight: 700" id="link-blog">BLOG</a>
+      <a href="../blog.html" id="link-blog">BLOG</a>
       <a href="../contacto.html" class="contacto-link" id="link-contacto">CONTÁCTENOS</a>
     </nav>
   </div>
@@ -251,10 +294,10 @@
       </div>
     </nav>
 
-    <section class="section bg-light page-header" style="padding-top: 20px; padding-bottom: 20px;">
+    <section class="section bg-light page-header page-header-compact">
       <div class="container text-center">
-        <h1 style="margin-top: 0; margin-bottom: 10px;">Catálogo Gramas Sintéticas <span style="color: var(--naranja-urgencia)">2026</span></h1>
-        <p class="section-desc" style="margin-bottom: 0;">Fibras de última tecnología con especificaciones reales del catálogo.</p>
+        <h1 class="page-header-title">Catálogo Gramas Sintéticas <span class="text-accent-orange">2026</span></h1>
+        <p class="section-desc mb-0">Fibras de última tecnología con especificaciones reales del catálogo.</p>
       </div>
     </section>
 
@@ -267,7 +310,6 @@
     <a href="#decorativa" class="cat-link">✨ Tapigrass</a>
    </div>
     </div>
-    <section id="deportivas" class="section">
 
     <section id="deportivas" class="section">
       <div class="container">
@@ -290,17 +332,8 @@
                 height="300"
                 fetchpriority="high"
               />
-              <div
-                class="zoom-circle"
-                style="
-                  background-image: url('../img/productos/gramas/grama-monofilamento-zoom.webp');
-                "
-              ></div>
-              <span
-                class="badge-tech"
-                style="background: var(--azul-confianza); color: white"
-                >FIFA STANDARD</span
-              >
+              <div class="zoom-circle zoom-mono"></div>
+              <span class="badge-tech badge-fifa">FIFA STANDARD</span>
             </div>
             <div class="tech-info">
               <h3>Monofilamento 50mm</h3>
@@ -329,6 +362,7 @@
                 href="https://wa.me/573112531330?text=Hola,%20me%20interesa%20cotizar%20Grama%20Monofilamento%2050mm"
                 class="btn-card"
                 target="_blank"
+                rel="noopener noreferrer"
                 >COTIZAR</a
               >
             </div>
@@ -341,12 +375,7 @@
                 alt="Grama Fibrilada 50mm"
                 class="main-photo"
               />
-              <div
-                class="zoom-circle"
-                style="
-                  background-image: url('../img/productos/gramas/grama-fibrilada-zoom.webp');
-                "
-              ></div>
+              <div class="zoom-circle zoom-fib"></div>
             </div>
             <div class="tech-info">
               <h3>Fibrilada 50mm</h3>
@@ -375,6 +404,7 @@
                 href="https://wa.me/573112531330?text=Hola,%20cotizar%20Grama%20Fibrilada%2050mm"
                 class="btn-card"
                 target="_blank"
+                rel="noopener noreferrer"
                 >COTIZAR</a
               >
             </div>
@@ -387,15 +417,8 @@
                 alt="Grama Fútbol Sin Relleno"
                 class="main-photo"
               />
-              <div
-                class="zoom-circle"
-                style="
-                  background-image: url('../img/productos/gramas/grama-sin-relleno-zoom.webp');
-                "
-              ></div>
-              <span class="badge-tech" style="background: #333; color: white"
-                >NO REQUIERE CAUCHO</span
-              >
+              <div class="zoom-circle zoom-sin-relleno"></div>
+              <span class="badge-tech badge-dark">NO REQUIERE CAUCHO</span>
             </div>
             <div class="tech-info">
               <h3>Fútbol Sin Relleno 25mm</h3>
@@ -423,6 +446,7 @@
                 href="https://wa.me/573112531330?text=Info%20Grama%20Sin%20Relleno%2025mm"
                 class="btn-card"
                 target="_blank"
+                rel="noopener noreferrer"
                 >COTIZAR</a
               >
             </div>
@@ -435,12 +459,7 @@
                 alt="Grama Sintética Tennis"
                 class="main-photo"
               />
-              <div
-                class="zoom-circle"
-                style="
-                  background-image: url('../img/productos/gramas/grama-tennis-zoom.webp');
-                "
-              ></div>
+              <div class="zoom-circle zoom-tennis"></div>
             </div>
             <div class="tech-info">
               <h3>Tipo Tennis 10mm</h3>
@@ -468,6 +487,7 @@
                 href="https://wa.me/573112531330?text=Cotizar%20Grama%20Tennis"
                 class="btn-card"
                 target="_blank"
+                rel="noopener noreferrer"
                 >COTIZAR</a
               >
             </div>
@@ -489,22 +509,13 @@
         <div class="products-list-tech">
           <article class="tech-card">
             <div class="tech-img-box">
-              <span
-                class="badge-tech"
-                style="background: var(--naranja-urgencia); color: white"
-                >ECONÓMICA</span
-              >
+              <span class="badge-tech badge-eco">ECONÓMICA</span>
               <img
                 src="../img/productos/gramas/paisajismo-20.webp"
                 alt="Ultra Grass 20mm"
                 class="main-photo"
               />
-              <div
-                class="zoom-circle"
-                style="
-                  background-image: url('../img/productos/gramas/paisajismo-20-zoom.webp');
-                "
-              ></div>
+              <div class="zoom-circle zoom-ultra-20"></div>
             </div>
             <div class="tech-info">
               <h3>Ultra Grass 20mm</h3>
@@ -532,6 +543,7 @@
                 href="https://wa.me/573112531330?text=Me%20interesa%20Ultra%20Grass%2020mm"
                 class="btn-card"
                 target="_blank"
+                rel="noopener noreferrer"
                 >COTIZAR</a
               >
             </div>
@@ -544,12 +556,7 @@
                 alt="Ultra Grass 25mm"
                 class="main-photo"
               />
-              <div
-                class="zoom-circle"
-                style="
-                  background-image: url('../img/productos/gramas/paisajismo-25-zoom.webp');
-                "
-              ></div>
+              <div class="zoom-circle zoom-ultra-25"></div>
             </div>
             <div class="tech-info">
               <h3>Ultra Grass 25mm</h3>
@@ -575,6 +582,7 @@
                 href="https://wa.me/573112531330?text=Me%20interesa%20Ultra%20Grass%2025mm"
                 class="btn-card"
                 target="_blank"
+                rel="noopener noreferrer"
                 >COTIZAR</a
               >
             </div>
@@ -582,22 +590,13 @@
 
           <article class="tech-card">
             <div class="tech-img-box">
-              <span
-                class="badge-tech"
-                style="background: var(--verde-principal); color: white"
-                >MÁS VENDIDA</span
-              >
+              <span class="badge-tech badge-bestseller">MÁS VENDIDA</span>
               <img
                 src="../img/productos/gramas/paisajismo-30.webp"
                 alt="Ultra Grass 30mm"
                 class="main-photo"
               />
-              <div
-                class="zoom-circle"
-                style="
-                  background-image: url('../img/productos/gramas/paisajismo-30-zoom.webp');
-                "
-              ></div>
+              <div class="zoom-circle zoom-ultra-30"></div>
             </div>
             <div class="tech-info">
               <h3>Ultra Grass 30mm</h3>
@@ -625,6 +624,7 @@
                 href="https://wa.me/573112531330?text=Me%20interesa%20Ultra%20Grass%2030mm"
                 class="btn-card"
                 target="_blank"
+                rel="noopener noreferrer"
                 >COTIZAR</a
               >
             </div>
@@ -637,12 +637,7 @@
                 alt="Ultra Grass 38mm"
                 class="main-photo"
               />
-              <div
-                class="zoom-circle"
-                style="
-                  background-image: url('../img/productos/gramas/paisajismo-38-zoom.webp');
-                "
-              ></div>
+              <div class="zoom-circle zoom-ultra-38"></div>
             </div>
             <div class="tech-info">
               <h3>Ultra Grass 38mm</h3>
@@ -668,6 +663,7 @@
                 href="https://wa.me/573112531330?text=Me%20interesa%20Ultra%20Grass%2038mm"
                 class="btn-card"
                 target="_blank"
+                rel="noopener noreferrer"
                 >COTIZAR</a
               >
             </div>
@@ -675,20 +671,13 @@
 
           <article class="tech-card">
             <div class="tech-img-box">
-              <span class="badge-tech" style="background: #000; color: white"
-                >PREMIUM</span
-              >
+              <span class="badge-tech badge-premium">PREMIUM</span>
               <img
                 src="../img/productos/gramas/paisajismo-40.webp"
                 alt="Ultra Grass 40mm"
                 class="main-photo"
               />
-              <div
-                class="zoom-circle"
-                style="
-                  background-image: url('../img/productos/gramas/paisajismo-40-zoom.webp');
-                "
-              ></div>
+              <div class="zoom-circle zoom-ultra-40"></div>
             </div>
             <div class="tech-info">
               <h3>Ultra Grass 40mm</h3>
@@ -714,6 +703,7 @@
                 href="https://wa.me/573112531330?text=Cotizar%20Ultra%20Grass%2040mm%20Premium"
                 class="btn-card"
                 target="_blank"
+                rel="noopener noreferrer"
                 >COTIZAR</a
               >
             </div>
@@ -734,20 +724,13 @@
         <div class="products-list-tech">
           <article class="tech-card">
             <div class="tech-img-box">
-              <span class="badge-tech" style="background: #666; color: white"
-                >FERIAS</span
-              >
+              <span class="badge-tech badge-fairs">FERIAS</span>
               <img
                 src="../img/productos/gramas/tapigrass-4.webp"
                 alt="Tapigrass 4mm"
                 class="main-photo"
               />
-              <div
-                class="zoom-circle"
-                style="
-                  background-image: url('../img/productos/gramas/tapigrass-4-zoom.webp');
-                "
-              ></div>
+              <div class="zoom-circle zoom-tapi-4"></div>
             </div>
             <div class="tech-info">
               <h3>Tapigrass 350 (4mm)</h3>
@@ -770,6 +753,7 @@
                 href="https://wa.me/573112531330?text=Info%20Tapigrass%204mm"
                 class="btn-card"
                 target="_blank"
+                rel="noopener noreferrer"
                 >COTIZAR</a
               >
             </div>
@@ -782,12 +766,7 @@
                 alt="Tapigrass 7mm"
                 class="main-photo"
               />
-              <div
-                class="zoom-circle"
-                style="
-                  background-image: url('../img/productos/gramas/tapigrass-7-zoom.webp');
-                "
-              ></div>
+              <div class="zoom-circle zoom-tapi-7"></div>
             </div>
             <div class="tech-info">
               <h3>Tapigrass 500 (7mm)</h3>
@@ -807,6 +786,7 @@
                 href="https://wa.me/573112531330?text=Info%20Tapigrass%207mm"
                 class="btn-card"
                 target="_blank"
+                rel="noopener noreferrer"
                 >COTIZAR</a
               >
             </div>
@@ -819,12 +799,7 @@
                 alt="Tapigrass 10mm"
                 class="main-photo"
               />
-              <div
-                class="zoom-circle"
-                style="
-                  background-image: url('../img/productos/gramas/tapigrass-10-zoom.webp');
-                "
-              ></div>
+              <div class="zoom-circle zoom-tapi-10"></div>
             </div>
             <div class="tech-info">
               <h3>Tapigrass 600 (10mm)</h3>
@@ -850,6 +825,7 @@
                 href="https://wa.me/573112531330?text=Info%20Tapigrass%2010mm"
                 class="btn-card"
                 target="_blank"
+                rel="noopener noreferrer"
                 >COTIZAR</a
               >
             </div>
@@ -862,12 +838,7 @@
                 alt="Tapigrass 15mm"
                 class="main-photo"
               />
-              <div
-                class="zoom-circle"
-                style="
-                  background-image: url('../img/productos/gramas/tapigrass-15.webp');
-                "
-              ></div>
+              <div class="zoom-circle zoom-tapi-15"></div>
             </div>
             <div class="tech-info">
               <h3>Tapigrass 800 (15mm)</h3>
@@ -895,6 +866,7 @@
                 href="https://wa.me/573112531330?text=Info%20Tapigrass%2015mm"
                 class="btn-card"
                 target="_blank"
+                rel="noopener noreferrer"
                 >COTIZAR</a
               >
             </div>
@@ -905,79 +877,30 @@
 
     <section id="instalacion" class="section bg-light">
       <div class="container">
-        <div class="category-header text-center" style="margin-bottom: 40px">
+        <div class="category-header text-center mb-40">
           <h2 class="section-title">Instalación Profesional</h2>
-          <p
-            style="
-              max-width: 700px;
-              margin: 0 auto;
-              font-size: 1.1rem;
-              color: #555;
-            "
-          >
+          <p class="install-lead">
             Servicio llave en mano. Transformamos tu espacio en 4 etapas
             certificadas.
           </p>
         </div>
 
-        <div
-          style="
-            display: flex;
-            flex-wrap: wrap;
-            gap: 40px;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 60px;
-          "
-        >
-          <div style="flex: 1; min-width: 300px; position: relative">
-            <div
-              style="
-                position: relative;
-                overflow: hidden;
-                border-radius: 20px;
-                box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
-              "
-            >
+        <div class="install-showcase">
+          <div class="install-media-col">
+            <div class="install-photo-frame">
               <img
                 src="../img/productos/gramas/instalacion-grama-sintetica.webp"
                 alt="Instalación profesional de grama sintética"
-                style="
-                  width: 100%;
-                  display: block;
-                  object-fit: cover;
-                  aspect-ratio: 16/9;
-                "
+                class="install-photo"
                 loading="lazy"
               />
-              <div
-                style="
-                  position: absolute;
-                  bottom: 20px;
-                  left: 20px;
-                  background: rgba(255, 255, 255, 0.95);
-                  padding: 10px 20px;
-                  border-radius: 50px;
-                  display: flex;
-                  align-items: center;
-                  gap: 10px;
-                  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
-                "
-              >
-                <i
-                  class="fas fa-map-marker-alt"
-                  style="color: var(--naranja-urgencia)"
-                ></i>
+              <div class="install-badge-card">
+                <i class="fas fa-map-marker-alt install-badge-icon"></i>
                 <div>
-                  <strong
-                    style="
-                      display: block;
-                      font-size: 0.9rem;
-                      color: var(--azul-oscuro);
-                    "
+                  <strong class="install-badge-title"
                     >Cobertura Costa Atlántica</strong
                   >
-                  <span style="font-size: 0.75rem; color: #666"
+                  <span class="install-badge-sub"
                     >Barranquilla • Cartagena • Sta. Marta</span
                   >
                 </div>
@@ -985,100 +908,47 @@
             </div>
           </div>
 
-          <div style="flex: 1; min-width: 300px; text-align: left">
-            <h3
-              style="
-                color: var(--azul-oscuro);
-                font-size: 1.8rem;
-                margin-bottom: 15px;
-              "
-            >
+          <div class="install-details-col">
+            <h3 class="install-details-title">
               ¿Por qué elegir nuestra instalación?
             </h3>
-            <ul
-              style="
-                list-style: none;
-                padding: 0;
-                margin-bottom: 25px;
-                font-size: 1rem;
-                color: #555;
-              "
-            >
-              <li style="margin-bottom: 10px">
-                <i
-                  class="fas fa-check-circle"
-                  style="color: var(--verde-principal); margin-right: 10px"
-                ></i
+            <ul class="install-features">
+              <li>
+                <i class="fas fa-check-circle"></i
                 >Personal asegurado y certificado.
               </li>
-              <li style="margin-bottom: 10px">
-                <i
-                  class="fas fa-check-circle"
-                  style="color: var(--verde-principal); margin-right: 10px"
-                ></i
+              <li>
+                <i class="fas fa-check-circle"></i
                 >Maquinaria especializada para cepillado.
               </li>
-              <li style="margin-bottom: 10px">
-                <i
-                  class="fas fa-check-circle"
-                  style="color: var(--verde-principal); margin-right: 10px"
-                ></i
+              <li>
+                <i class="fas fa-check-circle"></i
                 >Garantía real sobre mano de obra.
               </li>
             </ul>
             <a
               href="https://wa.me/573112531330?text=Hola,%20cotizar%20instalaci%C3%B3n"
-              class="btn-card"
-              style="
-                display: inline-block;
-                background-color: var(--naranja-urgencia);
-                color: white !important;
-                padding: 15px 35px;
-                border-radius: 50px;
-                font-weight: 800;
-                text-decoration: none;
-                box-shadow: 0 10px 20px rgba(255, 102, 0, 0.3);
-                transition: transform 0.3s;
-              "
+              class="btn-card btn-install-cta"
             >
               COTIZAR INSTALACIÓN AHORA
             </a>
           </div>
         </div>
 
-        <div
-          style="
-            background: white;
-            padding: 40px;
-            border-radius: 20px;
-            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
-          "
-        >
-          <h3
-            style="
-              text-align: center;
-              color: var(--azul-oscuro);
-              margin-bottom: 40px;
-            "
-          >
+        <div class="process-card-wrap">
+          <h3 class="process-card-title">
             Proceso Paso a Paso
           </h3>
 
-          <div
-            style="
-              display: grid;
-              grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-              gap: 30px;
-            "
-          >
+          <div class="process-grid-4">
             <div class="process-step">
               <div class="process-icon">
                 <i class="fas fa-ruler-combined"></i>
               </div>
-              <h4 style="margin-bottom: 10px; color: var(--azul-oscuro)">
+              <h4 class="process-step-title">
                 1. Adecuación
               </h4>
-              <p style="font-size: 0.85rem; color: #666; line-height: 1.4">
+              <p class="process-step-desc">
                 Nivelación topográfica, excavación y filtros de drenaje.
               </p>
             </div>
@@ -1087,10 +957,10 @@
               <div class="process-icon">
                 <i class="fas fa-layer-group"></i>
               </div>
-              <h4 style="margin-bottom: 10px; color: var(--azul-oscuro)">
+              <h4 class="process-step-title">
                 2. Base
               </h4>
-              <p style="font-size: 0.85rem; color: #666; line-height: 1.4">
+              <p class="process-step-desc">
                 Compactación de terreno y construcción de base granular.
               </p>
             </div>
@@ -1099,10 +969,10 @@
               <div class="process-icon">
                 <i class="fas fa-tools"></i>
               </div>
-              <h4 style="margin-bottom: 10px; color: var(--azul-oscuro)">
+              <h4 class="process-step-title">
                 3. Instalación
               </h4>
-              <p style="font-size: 0.85rem; color: #666; line-height: 1.4">
+              <p class="process-step-desc">
                 Unión profesional de rollos con pegante de poliuretano.
               </p>
             </div>
@@ -1111,10 +981,10 @@
               <div class="process-icon">
                 <i class="fas fa-check-circle"></i>
               </div>
-              <h4 style="margin-bottom: 10px; color: var(--azul-oscuro)">
+              <h4 class="process-step-title">
                 4. Acabados
               </h4>
-              <p style="font-size: 0.85rem; color: #666; line-height: 1.4">
+              <p class="process-step-desc">
                 Cepillado mecánico, arena de sílice y caucho granulado.
               </p>
             </div>
@@ -1126,24 +996,24 @@
 <footer>
   <div class="container footer-grid">
     <div class="footer-col">
-      <h3 style="color: #f0f7ff; margin-bottom: 15px;">GRAMAS Y PARQUES COLOMBIA</h3>
+      <h3>GRAMAS Y PARQUES COLOMBIA</h3>
       <p>
         Expertos en obras civiles recreativas. Transformamos espacios con
         calidad y cumplimiento.
       </p>
 
       <div class="social-links">
-        <a href="https://www.instagram.com/gramasyparquescolombia/" aria-label="Síguenos en Instagram" target="_blank">
+        <a href="https://www.instagram.com/gramasyparquescolombia/" aria-label="Síguenos en Instagram" target="_blank" rel="noopener noreferrer">
           <i class="fab fa-instagram"></i>
         </a>
-        <a href="https://web.facebook.com/gramasyparquescolombia" aria-label="Síguenos en Facebook" target="_blank">
+        <a href="https://web.facebook.com/gramasyparquescolombia" aria-label="Síguenos en Facebook" target="_blank" rel="noopener noreferrer">
           <i class="fab fa-facebook-f"></i>
         </a>
       </div>
     </div>
 
     <div class="footer-col">
-      <h3 style="color: #f0f7ff; margin-bottom: 15px;">Enlaces Rápidos</h3>
+      <h3>Enlaces Rápidos</h3>
       <ul class="footer-links">
         <li><a href="../index.html">Inicio</a></li>
         <li><a href="canchas-sinteticas.html">Canchas Deportivas</a></li>
@@ -1156,30 +1026,30 @@
     </div>
 
     <div class="footer-col">
-      <h3 style="color: #f0f7ff; margin-bottom: 15px;">Contacto</h3>
+      <h3>Contacto</h3>
       <p>
-        <i class="fas fa-map-marker-alt" style="color: var(--naranja-urgencia); margin-right: 5px"></i>
+        <i class="fas fa-map-marker-alt footer-contact-icon"></i>
         Cra 19D #52-85, Barranquilla - Atlántico
       </p>
       <p>
-        <i class="fas fa-phone-alt" style="color: var(--naranja-urgencia); margin-right: 5px"></i>
+        <i class="fas fa-phone-alt footer-contact-icon"></i>
         (+57) 311 253 1330
       </p>
       <p>
-        <i class="fas fa-envelope" style="color: var(--naranja-urgencia); margin-right: 5px"></i>
+        <i class="fas fa-envelope footer-contact-icon"></i>
         comercial@gramasyparquescolombia.com
       </p>
     </div>
   </div>
 
   <div class="copyright-bar">
-    <div class="container" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; text-align: center;">
+    <div class="container copyright-content">
       <span>© 2025 Gramas y Parques Colombia</span>
 
-      <div class="legal-links" style="font-size: 0.8rem; opacity: 0.6; font-weight: 300">
-        <a href="../politica-de-privacidad.html" style="color: inherit; text-decoration: none">Política de Privacidad</a>
-        <span style="margin: 0 5px">|</span>
-        <a href="../terminos-y-condiciones.html" style="color: inherit; text-decoration: none">Términos y Condiciones</a>
+      <div class="legal-links">
+        <a href="../politica-de-privacidad.html">Política de Privacidad</a>
+        <span class="legal-separator">|</span>
+        <a href="../terminos-y-condiciones.html">Términos y Condiciones</a>
       </div>
     </div>
   </div>
@@ -1189,6 +1059,7 @@
       class="whatsapp-float"
       id="wa-button"
       role="button"
+      tabindex="0"
       aria-label="Abrir chat de asesoría por WhatsApp"
     >
       <img
@@ -1203,14 +1074,14 @@
     <div class="wa-modal-overlay" id="wa-modal">
       <div class="wa-modal-content">
 
-          <span class="close-modal" id="close-wa" role="button" aria-label="Cerrar ventana">&times;</span>
+          <span class="close-modal" id="close-wa" role="button" tabindex="0" aria-label="Cerrar ventana">&times;</span>
 
         <div class="wa-header">
           <h3>💬 Asesoría en Línea</h3>
           <p>Ingeniería Recreativa</p>
         </div>
         <div class="wa-body">
-          <p style="font-size: 0.8rem; margin-bottom: 10px; color: #555">
+          <p class="wa-intro">
             Hola, para atenderte mejor por favor indícanos:
           </p>
                     <label for="wa-name">Tu Nombre:</label>
@@ -1226,7 +1097,7 @@
           </select>
           <label for="wa-desc">Cuéntanos más (Opcional):</label>
           <textarea id="wa-desc" rows="2"></textarea>
-          <button class="btn-whatsapp-send" id="btn-send-wa">
+          <button class="btn-whatsapp-send" id="btn-send-wa" type="button">
             INICIAR CHAT 🚀
           </button>
         </div>
@@ -1237,6 +1108,6 @@
     <i class="fas fa-arrow-up"></i>
 </a>
 
-    <script src="../js/main.js" defer></script>
+    <script src="../js/main.js?v=2" defer></script>
   </body>
 </html>
