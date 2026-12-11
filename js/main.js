@@ -156,7 +156,7 @@ function initWhatsApp() {
 
       const msg = `Hola, soy ${name}. Me interesa información sobre ${interest}. ${desc}`;
       window.open(
-        `https://wa.me/573112531330?text=${encodeURIComponent(msg)}`,
+        `https://wa.me/573161585467?text=${encodeURIComponent(msg)}`,
         "_blank",
       );
       waModal.style.display = "none";

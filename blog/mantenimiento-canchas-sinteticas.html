@@ -26,7 +26,7 @@
     <meta property="og:type" content="article" />
 
     <link rel="icon" href="../img/favicon.ico" type="image/x-icon" />
-    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/style.css?v=2" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -34,6 +34,7 @@
       href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@400;600&display=swap"
       rel="stylesheet"
       media="print"
+      data-async-css
       onload="this.media = 'all'"
     />
     <noscript>
@@ -48,6 +49,7 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
       media="print"
+      data-async-css
       onload="this.media = 'all'"
     />
     <noscript>
@@ -163,7 +165,6 @@
             class="logo-img"
             width="180"
             height="60"
-            fetchpriority="high"
           />
         </a>
         <div
@@ -177,7 +178,13 @@
         <nav class="nav-menu">
           <div class="dropdown">
             <a href="../productos/gramas.html" class="dropbtn">GRAMAS</a>
-            <span class="submenu-toggle" role="button">▼</span>
+            <span
+              class="submenu-toggle"
+              role="button"
+              aria-label="Ver subcategorías"
+              tabindex="0"
+              >▼</span
+            >
             <div class="dropdown-content">
               <a href="../productos/gramas.html"
                 ><strong>Ver Todo Gramas</strong></a
@@ -192,7 +199,13 @@
             <a href="../productos/canchas-sinteticas.html" class="dropbtn"
               >CANCHAS DEPORTIVAS</a
             >
-            <span class="submenu-toggle" role="button">▼</span>
+            <span
+              class="submenu-toggle"
+              role="button"
+              aria-label="Ver subcategorías"
+              tabindex="0"
+              >▼</span
+            >
             <div class="dropdown-content">
               <a href="../productos/canchas-sinteticas.html"
                 ><strong>Ver Portafolio</strong></a
@@ -213,7 +226,13 @@
           </div>
           <div class="dropdown">
             <a href="../productos/parques.html" class="dropbtn">PARQUES</a>
-            <span class="submenu-toggle" role="button">▼</span>
+            <span
+              class="submenu-toggle"
+              role="button"
+              aria-label="Ver subcategorías"
+              tabindex="0"
+              >▼</span
+            >
             <div class="dropdown-content">
               <a href="../productos/parques.html"
                 ><strong>Ver Todo Parques</strong></a
@@ -237,7 +256,13 @@
             <a href="../productos/mobiliario-urbano.html" class="dropbtn"
               >MOBILIARIO</a
             >
-            <span class="submenu-toggle" role="button">▼</span>
+            <span
+              class="submenu-toggle"
+              role="button"
+              aria-label="Ver subcategorías"
+              tabindex="0"
+              >▼</span
+            >
             <div class="dropdown-content">
               <a href="../productos/mobiliario-urbano.html"
                 ><strong>Ver Todo Mobiliario</strong></a
@@ -256,7 +281,7 @@
               >
             </div>
           </div>
-          <a href="../blog.html" style="font-weight: 700; color: #ff6600"
+          <a href="../blog.html" class="nav-blog-active"
             >BLOG</a
           >
           <a href="../contacto.html" class="contacto-link">CONTÁCTENOS</a>
@@ -264,17 +289,10 @@
       </div>
     </header>
 
-    <div
-      class="container"
-      style="padding: 15px 0; font-size: 0.9rem; color: #666"
-    >
-      <a href="../index.html" style="color: #ff6600; text-decoration: none"
-        >Inicio</a
-      >
+    <div class="container blog-breadcrumbs">
+      <a href="../index.html">Inicio</a>
       /
-      <a href="../blog.html" style="color: #ff6600; text-decoration: none"
-        >Blog</a
-      >
+      <a href="../blog.html">Blog</a>
       /
       <span>Mantenimiento de Canchas</span>
     </div>
@@ -289,21 +307,18 @@
         <img
           src="img/mantenimiento-portada.webp"
           alt="Mantenimiento de cancha sintética"
-          style="width: 100%; border-radius: 10px; margin-bottom: 25px"
+          class="blog-cover-img"
         />
 
         <div class="article-body">
-          <p
-            class="lead"
-            style="font-size: 1.2rem; font-weight: 600; margin-bottom: 20px"
-          >
+          <p class="lead">
             Construir una cancha sintética cuesta millones. Dejarla sin
             mantenimiento es tirar ese dinero a la basura.
           </p>
 
           <div class="alert-box">
             <strong>⚠️ ¿Tu cancha presenta estos síntomas?</strong>
-            <ul style="margin-top: 10px; margin-bottom: 0">
+            <ul class="alert-list">
               <li>El caucho negro se acumula en las esquinas.</li>
               <li>
                 La fibra está "acostada" y el balón rueda demasiado rápido.
@@ -338,21 +353,12 @@
           </p>
         </div>
 
-        <div
-          style="
-            text-align: center;
-            margin-top: 50px;
-            padding: 40px 20px;
-            background-color: #fff9f2;
-            border-radius: 15px;
-            border: 1px dashed #ff6600;
-          "
-        >
-          <h3 style="margin-top: 0; font-size: 1.4rem">
+        <div class="blog-cta-box blog-cta-box--warm">
+          <h3 class="blog-cta-title">
             ¿Hace cuánto no revisas tu cancha?
           </h3>
           <p>Agenda una visita técnica de diagnóstico sin compromiso.</p>
-          <a href="https://wa.me/573112531330" class="btn-orange-cta"
+          <a href="https://wa.me/573161585467" class="btn-orange-cta"
             >AGENDAR MANTENIMIENTO AHORA</a
           >
         </div>
@@ -360,11 +366,11 @@
 
       <aside>
         <div class="sidebar-widget">
-          <h4 style="margin-bottom: 15px; color: #0a2342">Asesoría Técnica</h4>
-          <p style="font-size: 0.9rem; margin-bottom: 20px; color: #666">
+          <h4>Asesoría Técnica</h4>
+          <p>
             Cuidamos tu negocio con ingeniería recreativa de alto nivel.
           </p>
-          <a href="https://wa.me/573112531330" class="btn-orange-cta"
+          <a href="https://wa.me/573161585467" class="btn-orange-cta"
             >WHATSAPP ASESOR</a
           >
         </div>
@@ -374,7 +380,7 @@
     <footer>
       <div class="container footer-grid">
         <div class="footer-col">
-          <h3 style="color: #f0f7ff; margin-bottom: 15px">
+          <h3>
             GRAMAS Y PARQUES COLOMBIA
           </h3>
           <p>
@@ -384,19 +390,23 @@
           <div class="social-links">
             <a
               href="https://www.instagram.com/gramasyparquescolombia/"
+              aria-label="Síguenos en Instagram"
               target="_blank"
+              rel="noopener noreferrer"
               ><i class="fab fa-instagram"></i
             ></a>
             <a
               href="https://web.facebook.com/gramasyparquescolombia"
+              aria-label="Síguenos en Facebook"
               target="_blank"
+              rel="noopener noreferrer"
               ><i class="fab fa-facebook-f"></i
             ></a>
           </div>
         </div>
 
         <div class="footer-col">
-          <h3 style="color: #f0f7ff; margin-bottom: 15px">Enlaces Rápidos</h3>
+          <h3>Enlaces Rápidos</h3>
           <ul class="footer-links">
             <li><a href="../index.html">Inicio</a></li>
             <li>
@@ -417,63 +427,41 @@
         </div>
 
         <div class="footer-col">
-          <h3 style="color: #f0f7ff; margin-bottom: 15px">Contacto</h3>
+          <h3>Contacto</h3>
           <p>
-            <i
-              class="fas fa-map-marker-alt"
-              style="color: #ff6600; margin-right: 5px"
-            ></i>
+            <i class="fas fa-map-marker-alt blog-contact-icon"></i>
             Cra 19D #52-85, Barranquilla
           </p>
           <p>
-            <i
-              class="fas fa-phone-alt"
-              style="color: #ff6600; margin-right: 5px"
-            ></i>
-            (+57) 311 253 1330
+            <i class="fas fa-phone-alt blog-contact-icon"></i>
+            (+57) 316 158 5467
           </p>
           <p>
-            <i
-              class="fas fa-envelope"
-              style="color: #ff6600; margin-right: 5px"
-            ></i>
+            <i class="fas fa-envelope blog-contact-icon"></i>
             comercial@gramasyparquescolombia.com
           </p>
         </div>
       </div>
 
       <div class="copyright-bar">
-        <div
-          class="container"
-          style="
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-          "
-        >
-          <span>© 2025 Gramas y Parques Colombia</span>
-          <div
-            class="legal-links"
-            style="font-size: 0.8rem; opacity: 0.6; margin-top: 5px"
-          >
-            <a
-              href="../politica-de-privacidad.html"
-              style="color: inherit; text-decoration: none"
-              >Política de Privacidad</a
-            >
+        <div class="container copyright-content">
+          <span>© 2027 Gramas y Parques Colombia</span>
+          <div class="legal-links--blog">
+            <a href="../politica-de-privacidad.html">Política de Privacidad</a>
             |
-            <a
-              href="../terminos-y-condiciones.html"
-              style="color: inherit; text-decoration: none"
-              >Términos y Condiciones</a
-            >
+            <a href="../terminos-y-condiciones.html">Términos y Condiciones</a>
           </div>
         </div>
       </div>
     </footer>
 
-    <div class="whatsapp-float" id="wa-button">
+    <div
+      class="whatsapp-float"
+      id="wa-button"
+      role="button"
+      tabindex="0"
+      aria-label="Abrir chat de asesoría por WhatsApp"
+    >
       <img
         src="../img/whatsapp-icon.svg"
         alt="WhatsApp"
@@ -481,10 +469,14 @@
         height="40"
       />
     </div>
-    <a href="#" class="btn-scroll-top" id="scrollTopBtn"
+    <a
+      href="#"
+      class="btn-scroll-top"
+      id="scrollTopBtn"
+      aria-label="Volver arriba"
       ><i class="fas fa-arrow-up"></i
     ></a>
 
-    <script src="../js/main.js" defer></script>
+    <script src="../js/main.js?v=2" defer></script>
   </body>
 </html>

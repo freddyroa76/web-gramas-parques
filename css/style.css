@@ -2011,3 +2011,91 @@ main > .section:first-of-type,
   color: #666;
   line-height: 1.4;
 }
+
+/* Artículos del blog y plantilla-maestra.html */
+.blog-breadcrumbs {
+  padding: 15px 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+.blog-breadcrumbs a {
+  color: #ff6600;
+  text-decoration: none;
+}
+.blog-cover-img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+.blog-cover-img--shadow {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+.article-body .lead {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+.alert-list {
+  margin-top: 10px;
+  margin-bottom: 0;
+}
+.sidebar-widget h4 {
+  margin-bottom: 15px;
+  color: #0a2342;
+}
+.sidebar-widget p {
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+  color: #666;
+}
+.blog-cta-box {
+  text-align: center;
+  margin-top: 50px;
+  padding: 40px 20px;
+  border-radius: 15px;
+}
+.blog-cta-box--warm {
+  background-color: #fff9f2;
+  border: 1px dashed #ff6600;
+}
+.blog-cta-box--peach {
+  background-color: #fff5eb;
+  border: 1px dashed #ff6600;
+}
+.blog-cta-box--blue {
+  background-color: #f0f7ff;
+  border: 1px dashed #0277bd;
+}
+.blog-cta-title {
+  margin-top: 0;
+  font-size: 1.4rem;
+}
+.blog-cta-title--lg {
+  margin-top: 0;
+  font-size: 1.5rem;
+  color: #333;
+}
+.blog-cta-title--blue {
+  margin-top: 0;
+  color: #0277bd;
+}
+.blog-cta-desc {
+  margin-bottom: 25px;
+}
+.blog-contact-icon {
+  color: #ff6600;
+  margin-right: 5px;
+}
+.blog-copyright-simple {
+  text-align: center;
+  padding: 20px;
+}
+.legal-links--blog {
+  font-size: 0.8rem;
+  opacity: 0.6;
+  margin-top: 5px;
+}
+.legal-links--blog a {
+  color: inherit;
+  text-decoration: none;
+}
