@@ -7,7 +7,7 @@ document
 
 document.addEventListener("DOMContentLoaded", function () {
   console.log(
-    "⚡ JS Experto: Gramas y Parques - Sistema de Filtrado Integrado",
+    "⚡ JS Experto: Parques Barranquilla - Sistema de Filtrado Integrado",
   );
 
   // ======================================================
