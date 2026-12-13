@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://freddyroa76.github.io/web-gramas-parques/sitemap.xml
