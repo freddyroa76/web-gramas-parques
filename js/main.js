@@ -154,7 +154,7 @@ function initWhatsApp() {
         return;
       }
 
-      const msg = `Mensaje desde parquesinfantilesbarranquilla.com\nNombre: ${name}\nSolicitud: ${interest}${desc ? ` - ${desc}` : ""}`;
+      const msg = `*Mensaje desde parquesinfantilesbarranquilla.com*\n\n*Nombre:* ${name}\n*Interés:* ${interest}${desc ? `\n*Solicitud:* ${desc}` : ""}`;
       window.open(
         `https://wa.me/573161585467?text=${encodeURIComponent(msg)}`,
         "_blank",
