@@ -154,7 +154,7 @@ function initWhatsApp() {
         return;
       }
 
-      const msg = `Hola, soy ${name}. Me interesa información sobre ${interest}. ${desc}`;
+      const msg = `Asunto: Mensaje desde parquesinfantilesbarranquilla.com\nHola, soy ${name}. Me interesa información sobre ${interest}.${desc ? ` ${desc}` : ""}`;
       window.open(
         `https://wa.me/573161585467?text=${encodeURIComponent(msg)}`,
         "_blank",
